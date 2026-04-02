@@ -44,11 +44,26 @@
 
 
 #number1 =  int(input("Enter the first number: "))
-number2 =  int(input("Enter the second number: "))
+#number2 =  int(input("Enter the second number: "))
 
 #number1   = number1 + number2
 #number2   = number1 - number2
-number1   = number1 - number2
+#number1   = number1 - number2
 
-#print("number1: ",number1)
-#print("number2: ",number2)
+#print("number1: ",number1)print("number2: ",number2)
+
+#celsius =  float(input("Enter the temperature in celsius: "))
+
+#fahrenheit =  (celsius * 9/5) + 32
+
+#print(fahrenheit)
+
+checknumber = int(input("Enter a number: "))
+#rinf("Even" if checknumber%2==0 else "Odd")
+
+if checknumber%2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+    
