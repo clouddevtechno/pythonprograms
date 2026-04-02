@@ -1,4 +1,4 @@
-print("hello world")
+#print("hello world")
 
 #name  = "tanuja"
 #print(name)
@@ -23,11 +23,32 @@ print("hello world")
 #squarenumber = number*number
 #print(squarenumber)
 
-number1  =  int(input("Enter a number: "))
-number2  =  int(input("Enter a second number: "))
-print(number1)
-print(number2)
-number1,number2 = number2,number1
-print(number1)
-print(number2)
+#number1  =  int(input("Enter a number: "))
+#number2  =  int(input("Enter a second number: "))
+#print(number1)
+#print(number2)
+#number1,number2 = number2,number1
+#print(number1)
+#print(number2)
 
+
+#number1 = int(input("Enter a first number: "))
+#number2 = int(input("Enter a second number: "))
+
+#temp = number1
+#number1= number2
+#number2 = temp
+
+#print("number1: ",number1)
+#print("number2: ",number2)
+
+
+#number1 =  int(input("Enter the first number: "))
+number2 =  int(input("Enter the second number: "))
+
+#number1   = number1 + number2
+#number2   = number1 - number2
+number1   = number1 - number2
+
+#print("number1: ",number1)
+#print("number2: ",number2)
